@@ -15,4 +15,7 @@ text = "Boton de dado"
 [node name="StaticBody2D" parent="." unique_id=365131839 instance=ExtResource("1_do71n")]
 position = Vector2(527, 241)
 
+[node name="StaticBody2D2" parent="." unique_id=475379635 instance=ExtResource("1_do71n")]
+position = Vector2(386, 240)
+
 [connection signal="button_down" from="Button" to="StaticBody2D" method="_on_button_button_down"]
