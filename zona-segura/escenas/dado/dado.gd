@@ -11,5 +11,6 @@ func dado():
 	cara_dado.frame = numero_de_dado -1
 	print("hola soy dado, saque: ", numero_de_dado)
 
-func _on_button_button_down():
+
+func _on_button_pressed():
 	dado()

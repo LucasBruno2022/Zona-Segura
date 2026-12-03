@@ -4,18 +4,8 @@
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935]
 
-[node name="Button" type="Button" parent="." unique_id=1801588009]
-offset_left = 427.0
-offset_top = 465.0
-offset_right = 661.0
-offset_bottom = 518.0
-theme_override_font_sizes/font_size = 32
-text = "Boton de dado"
-
-[node name="StaticBody2D" parent="." unique_id=365131839 instance=ExtResource("1_do71n")]
-position = Vector2(527, 241)
-
 [node name="StaticBody2D2" parent="." unique_id=475379635 instance=ExtResource("1_do71n")]
 position = Vector2(386, 240)
 
-[connection signal="button_down" from="Button" to="StaticBody2D" method="_on_button_button_down"]
+[node name="StaticBody2D" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
+position = Vector2(616, 241)
