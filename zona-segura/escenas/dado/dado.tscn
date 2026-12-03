@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cufhkroptgvp4"]
+
+[ext_resource type="Texture2D" uid="uid://cid8coqjv4rqw" path="res://sprite_dado.png" id="1_e1p6e"]
+[ext_resource type="Script" uid="uid://b5f2opyi2f6r7" path="res://escenas/dado/dado.gd" id="1_xy5ec"]
+
+[node name="StaticBody2D" type="Node2D" unique_id=475379635]
+script = ExtResource("1_xy5ec")
+
+[node name="cara_1" type="Sprite2D" parent="." unique_id=1724678551]
+texture = ExtResource("1_e1p6e")
+region_enabled = true
+region_rect = Rect2(0, 0, 67.56224, 64)
+
+[node name="cara_2" type="Sprite2D" parent="." unique_id=793347328]
+visible = false
+texture = ExtResource("1_e1p6e")
+region_enabled = true
+region_rect = Rect2(66.69899, 0.38554382, 67.56224, 64)
+
+[node name="cara_3" type="Sprite2D" parent="." unique_id=318178763]
+visible = false
+texture = ExtResource("1_e1p6e")
+region_enabled = true
+region_rect = Rect2(132.24135, 0, 67.56224, 64)
+
+[node name="cara_4" type="Sprite2D" parent="." unique_id=336359759]
+visible = false
+texture = ExtResource("1_e1p6e")
+region_enabled = true
+region_rect = Rect2(198.16925, 0, 67.56224, 64)
+
+[node name="cara_5" type="Sprite2D" parent="." unique_id=1013390124]
+visible = false
+texture = ExtResource("1_e1p6e")
+region_enabled = true
+region_rect = Rect2(264.09717, 0, 67.56224, 64)
+
+[node name="cara_6" type="Sprite2D" parent="." unique_id=1581602050]
+visible = false
+texture = ExtResource("1_e1p6e")
+region_enabled = true
+region_rect = Rect2(331.1817, 0.38554382, 67.56224, 64)
