@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dvkdphr2xsdqt"]
+
+[ext_resource type="PackedScene" uid="uid://cufhkroptgvp4" path="res://escenas/dado/dado.tscn" id="1_do71n"]
+
+[node name="escena_prueba" type="Node2D" unique_id=366444935]
+
+[node name="StaticBody2D2" parent="." unique_id=475379635 instance=ExtResource("1_do71n")]
+position = Vector2(386, 240)
+
+[node name="StaticBody2D" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
+position = Vector2(616, 241)
