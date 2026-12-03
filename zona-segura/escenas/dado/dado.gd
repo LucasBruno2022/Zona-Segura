@@ -1,3 +1,4 @@
+class_name Eldado
 extends Node2D
 
 var numero_de_dado
