@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://dok71t3uw58bn" path="res://escenas/casillero/casillero.tscn" id="2_h4lfn"]
 [ext_resource type="Texture2D" uid="uid://ducic1ihedsxf" path="res://icon.svg" id="3_geivr"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5bk5"]
+
 [node name="losetas" type="Node2D" unique_id=629117344]
 script = ExtResource("1_fhv4k")
 metadata/_edit_group_ = true
@@ -32,3 +34,11 @@ scale = Vector2(1, 1)
 [node name="casillero3" parent="L_casilleros" unique_id=1529699295 instance=ExtResource("2_h4lfn")]
 position = Vector2(0, -400)
 scale = Vector2(1, 1)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=247043410]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=284329924]
+scale = Vector2(15, 15)
+shape = SubResource("RectangleShape2D_u5bk5")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

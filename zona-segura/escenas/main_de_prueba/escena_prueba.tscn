@@ -8,33 +8,45 @@
 [node name="escena_prueba" type="Node2D" unique_id=366444935]
 script = ExtResource("1_qwqio")
 
-[node name="StaticBody2D" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
+[node name="dado" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
 position = Vector2(616, 241)
 
-[node name="losetas" parent="." unique_id=629117344 instance=ExtResource("2_lyhg5")]
-position = Vector2(890, 275)
+[node name="C_losetas" type="Node2D" parent="." unique_id=611828411]
 
-[node name="losetas2" parent="." unique_id=1038137604 instance=ExtResource("2_lyhg5")]
-position = Vector2(356, 251)
+[node name="losetas2" parent="C_losetas" unique_id=1138871686 instance=ExtResource("2_lyhg5")]
+position = Vector2(360, 127)
 
-[node name="Button" type="Button" parent="." unique_id=1754653621]
-offset_left = 444.0
-offset_top = 455.0
-offset_right = 540.0
-offset_bottom = 486.0
-text = "girar loseta"
+[node name="losetas" parent="C_losetas" unique_id=629117344 instance=ExtResource("2_lyhg5")]
+position = Vector2(596, 483)
 
-[node name="Button2" type="Button" parent="." unique_id=980972936]
-offset_left = 278.0
-offset_top = 455.0
-offset_right = 390.0
-offset_bottom = 486.0
-text = "activar loseta"
+[node name="losetas3" parent="C_losetas" unique_id=2132812793 instance=ExtResource("2_lyhg5")]
+position = Vector2(935, 114)
 
 [node name="jugador" parent="." unique_id=110248224 instance=ExtResource("4_xt27s")]
-position = Vector2(193, 298)
+position = Vector2(225, 461)
 
-[node name="Camera2D" type="Camera2D" parent="jugador" unique_id=180970888]
+[node name="Control" type="Control" parent="." unique_id=178266556]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[connection signal="button_down" from="Button" to="losetas" method="_on_button_button_down"]
-[connection signal="button_down" from="Button2" to="losetas" method="_on_button_2_button_down"]
+[node name="rotar_los" type="Button" parent="Control" unique_id=1754653621]
+layout_mode = 0
+offset_left = 885.0
+offset_top = 565.0
+offset_right = 981.0
+offset_bottom = 596.0
+text = "girar loseta"
+
+[node name="activar_los" type="Button" parent="Control" unique_id=980972936]
+layout_mode = 0
+offset_left = 878.0
+offset_top = 476.0
+offset_right = 990.0
+offset_bottom = 507.0
+text = "activar loseta"
+
+[connection signal="resultado_de_dado" from="dado" to="." method="_on_dado_resultado_de_dado"]
+[connection signal="button_down" from="Control/rotar_los" to="." method="_on_rotar_los_button_down"]
+[connection signal="button_down" from="Control/activar_los" to="." method="_on_activar_los_button_down"]
