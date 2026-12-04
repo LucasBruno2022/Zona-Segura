@@ -1,21 +1,40 @@
 class_name Loseta
 extends Node2D
 
-
-@onready var casilleros = $casilleros
-@export var casillero: PackedScene
-@export_range(1, 5) var columnas := 3
-@export_range(1, 5) var filas := 3
-
-@export var separacion := 128
-
+@onready var casilleros = $L_casilleros
+@onready var frente = $frente
+@onready var reves = $dorso
 
 func _ready():
-	generar_casilleros()
+	frente.visible = false
+	reves.visible = true
+	casilleros.visible = false
 
-func generar_casilleros():
-	for x in range(columnas):
-		for y in range(filas):
-			var nuevo_casillero = casillero.instantiate()
-			nuevo_casillero.position = Vector2(x * separacion,y * separacion)
-			casilleros.add_child(nuevo_casillero)
+#func _process(delta):
+	#if Input.is_action_just_pressed("clic_izquierdo"):
+		#activar_loseta()
+		#obtener_markers()
+
+func loseta_activada():
+	casilleros.visible = frente.visible
+
+func activar_loseta():
+	frente.visible = !frente.visible
+	reves.visible = !reves.visible
+	loseta_activada()
+
+func obtener_markers():
+	var markers = []
+	if not frente.visible:
+		return markers
+	for casillero in casilleros.get_children():
+		markers.append(casillero.centro.global_position)
+	return markers
+
+
+func _on_button_button_down():
+	rotation_degrees += 90 # Replace with function body.
+
+
+func _on_button_2_button_down():
+	activar_loseta()

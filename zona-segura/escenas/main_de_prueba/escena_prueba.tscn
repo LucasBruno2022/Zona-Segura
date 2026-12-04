@@ -1,11 +1,34 @@
 [gd_scene format=3 uid="uid://dvkdphr2xsdqt"]
 
 [ext_resource type="PackedScene" uid="uid://cufhkroptgvp4" path="res://escenas/dado/dado.tscn" id="1_do71n"]
+[ext_resource type="Script" uid="uid://df77mt4cx281a" path="res://escenas/main_de_prueba/escena_prueba.gd" id="1_qwqio"]
+[ext_resource type="PackedScene" uid="uid://4ebuoi01gsd8" path="res://escenas/losetas/losetas.tscn" id="2_lyhg5"]
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935]
+script = ExtResource("1_qwqio")
 
 [node name="StaticBody2D2" parent="." unique_id=475379635 instance=ExtResource("1_do71n")]
 position = Vector2(386, 240)
 
 [node name="StaticBody2D" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
 position = Vector2(616, 241)
+
+[node name="losetas" parent="." unique_id=629117344 instance=ExtResource("2_lyhg5")]
+position = Vector2(890, 275)
+
+[node name="Button" type="Button" parent="." unique_id=1754653621]
+offset_left = 444.0
+offset_top = 455.0
+offset_right = 540.0
+offset_bottom = 486.0
+text = "girar loseta"
+
+[node name="Button2" type="Button" parent="." unique_id=980972936]
+offset_left = 278.0
+offset_top = 455.0
+offset_right = 390.0
+offset_bottom = 486.0
+text = "activar loseta"
+
+[connection signal="button_down" from="Button" to="losetas" method="_on_button_button_down"]
+[connection signal="button_down" from="Button2" to="losetas" method="_on_button_2_button_down"]
