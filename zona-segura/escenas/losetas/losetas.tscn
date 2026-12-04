@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://4ebuoi01gsd8"]
+
+[ext_resource type="Script" uid="uid://hd84ouyn42pb" path="res://escenas/losetas/losetas.gd" id="1_fhv4k"]
+[ext_resource type="PackedScene" uid="uid://dok71t3uw58bn" path="res://escenas/casillero/casillero.tscn" id="2_h4lfn"]
+[ext_resource type="Texture2D" uid="uid://ducic1ihedsxf" path="res://icon.svg" id="3_geivr"]
+
+[node name="losetas" type="Node2D" unique_id=629117344]
+script = ExtResource("1_fhv4k")
+metadata/_edit_group_ = true
+
+[node name="frente" type="Sprite2D" parent="." unique_id=2013358668]
+modulate = Color(0.24313726, 1, 1, 1)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("3_geivr")
+
+[node name="dorso" type="Sprite2D" parent="." unique_id=1671780501]
+modulate = Color(0, 0, 0, 1)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("3_geivr")
+
+[node name="L_casilleros" type="Node2D" parent="." unique_id=1836939122]
+position = Vector2(0, 100)
+scale = Vector2(0.5, 0.5)
+
+[node name="casillero1" parent="L_casilleros" unique_id=1122134136 instance=ExtResource("2_h4lfn")]
+scale = Vector2(1, 1)
+
+[node name="casillero2" parent="L_casilleros" unique_id=118920609 instance=ExtResource("2_h4lfn")]
+position = Vector2(0, -200)
+scale = Vector2(1, 1)
+
+[node name="casillero3" parent="L_casilleros" unique_id=1529699295 instance=ExtResource("2_h4lfn")]
+position = Vector2(0, -400)
+scale = Vector2(1, 1)

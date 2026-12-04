@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dok71t3uw58bn"]
+
+[ext_resource type="Texture2D" uid="uid://ducic1ihedsxf" path="res://icon.svg" id="1_2jcoo"]
+[ext_resource type="Script" uid="uid://df054abkfj5ti" path="res://escenas/casillero/casillero.gd" id="1_f7ceg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5bk5"]
+
+[node name="casillero" type="Node2D" unique_id=1122134136]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_f7ceg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1246844455]
+texture = ExtResource("1_2jcoo")
+
+[node name="centro" type="Marker2D" parent="." unique_id=1231977714]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=804702015]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1961140873]
+scale = Vector2(6.283028, 6.1020536)
+shape = SubResource("RectangleShape2D_u5bk5")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
