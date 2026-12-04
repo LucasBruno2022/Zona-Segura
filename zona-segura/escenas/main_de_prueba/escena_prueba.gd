@@ -5,9 +5,9 @@ extends Node2D
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	loseta.activar_loseta()
-	pass # Replace with function body.
+	for cas in $losetas/L_casilleros.get_children():
+		cas.seleccionado.connect(_on_casillero_seleccionado)
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	pass
+func _on_casillero_seleccionado(posicion):
+	$jugador.Moverme_a(posicion)

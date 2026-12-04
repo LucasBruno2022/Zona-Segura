@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dmxmgy6jnijm4"]
+
+[ext_resource type="Script" uid="uid://cevs7ygo6ft0h" path="res://escenas/jugador/jugador.gd" id="1_8cmsc"]
+[ext_resource type="Texture2D" uid="uid://ducic1ihedsxf" path="res://icon.svg" id="1_vquro"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5bk5"]
+
+[node name="jugador" type="CharacterBody2D" unique_id=110248224]
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_8cmsc")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1041515733]
+modulate = Color(1, 0.2509804, 0.36862746, 1)
+texture = ExtResource("1_vquro")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1801736753]
+scale = Vector2(6, 6)
+shape = SubResource("RectangleShape2D_u5bk5")
