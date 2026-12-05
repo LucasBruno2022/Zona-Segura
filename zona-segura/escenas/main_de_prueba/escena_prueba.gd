@@ -1,7 +1,7 @@
 class_name Main
 extends Node2D
 
-@export var array_losetas: Array[Loseta]
+@export var array_losetas: Array[Loseta_Base]
 @onready var dado = $dado
 
 # Called when the node enters the scene tree for the first time.

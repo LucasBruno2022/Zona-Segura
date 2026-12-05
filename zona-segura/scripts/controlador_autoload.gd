@@ -2,7 +2,7 @@ class_name Controlador
 extends Node
 
 var movimientos_disponibles := 0
-var loseta_seleccionada: Loseta
+var loseta_seleccionada: Loseta_Base
 
 func establecer_movimientos(cantidad):
 	movimientos_disponibles = cantidad
@@ -18,7 +18,7 @@ func gastar_movimiento():
 	print("Movimientos restantes: ", movimientos_disponibles)
 	return true
 
-func seleccionar_loseta(loseta: Loseta):
+func seleccionar_loseta(loseta: Loseta_Base):
 	if loseta_seleccionada:
 		loseta_seleccionada.seleccionada = false
 

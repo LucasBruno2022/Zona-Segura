@@ -2,29 +2,24 @@
 
 [ext_resource type="PackedScene" uid="uid://cufhkroptgvp4" path="res://escenas/dado/dado.tscn" id="1_do71n"]
 [ext_resource type="Script" uid="uid://df77mt4cx281a" path="res://escenas/main_de_prueba/escena_prueba.gd" id="1_qwqio"]
-[ext_resource type="PackedScene" uid="uid://4ebuoi01gsd8" path="res://escenas/losetas/losetas.tscn" id="2_lyhg5"]
+[ext_resource type="PackedScene" uid="uid://cl6nycl6i7mo1" path="res://escenas/losetas/loseta_recta.tscn" id="3_xt27s"]
+[ext_resource type="PackedScene" uid="uid://brxsnpu08ga8f" path="res://escenas/losetas/loseta_meta.tscn" id="4_k52q3"]
 [ext_resource type="PackedScene" uid="uid://dmxmgy6jnijm4" path="res://escenas/jugador/jugador.tscn" id="4_xt27s"]
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935 node_paths=PackedStringArray("array_losetas")]
 script = ExtResource("1_qwqio")
-array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2"), NodePath("C_losetas/losetas3"), NodePath("C_losetas/losetas4"), null]
+array_losetas = [NodePath("C_losetas/losetas"), null]
 
 [node name="dado" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
 position = Vector2(1078, 218)
 
 [node name="C_losetas" type="Node2D" parent="." unique_id=611828411]
 
-[node name="losetas2" parent="C_losetas" unique_id=1138871686 instance=ExtResource("2_lyhg5")]
-position = Vector2(266, 484)
+[node name="losetas" parent="C_losetas" unique_id=629117344 instance=ExtResource("3_xt27s")]
+position = Vector2(377, 398)
 
-[node name="losetas" parent="C_losetas" unique_id=629117344 instance=ExtResource("2_lyhg5")]
-position = Vector2(596, 483)
-
-[node name="losetas3" parent="C_losetas" unique_id=2132812793 instance=ExtResource("2_lyhg5")]
-position = Vector2(925, 480)
-
-[node name="losetas4" parent="C_losetas" unique_id=1722437745 instance=ExtResource("2_lyhg5")]
-position = Vector2(596, 164)
+[node name="losetas2" parent="C_losetas" unique_id=148298531 instance=ExtResource("4_k52q3")]
+position = Vector2(815, 399)
 
 [node name="jugador" parent="." unique_id=110248224 instance=ExtResource("4_xt27s")]
 position = Vector2(212.00012, 124.00001)

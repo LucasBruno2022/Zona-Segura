@@ -1,4 +1,4 @@
-class_name Loseta
+class_name Loseta_Base
 extends Node2D
 
 @onready var casilleros = $L_casilleros
@@ -28,8 +28,6 @@ func loseta_seleccionada():
 	ControladorAutoload.seleccionar_loseta(self)
 
 func obtener_markers():
-	if frente.visible == false:
-		return []
 	var markers = []
 	if not frente.visible:
 		return markers
@@ -38,6 +36,8 @@ func obtener_markers():
 	return markers
 
 func rotar_loseta():
+	if not esta_activada:
+		return
 	if ControladorAutoload.gastar_movimiento():
 		rotation_degrees += 90 # Replace with function body.
 

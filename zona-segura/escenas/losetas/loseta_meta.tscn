@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://brxsnpu08ga8f"]
+
+[ext_resource type="PackedScene" uid="uid://4ebuoi01gsd8" path="res://escenas/losetas/losetas.tscn" id="1_ppsqx"]
+[ext_resource type="Script" uid="uid://dn3xj6qx70hob" path="res://escenas/losetas/losetas_meta.gd" id="2_xaod2"]
+[ext_resource type="PackedScene" uid="uid://dok71t3uw58bn" path="res://escenas/casillero/casillero.tscn" id="3_wfpwg"]
+
+[node name="losetas" unique_id=629117344 instance=ExtResource("1_ppsqx")]
+script = ExtResource("2_xaod2")
+
+[node name="L_casilleros" parent="." index="2" unique_id=1836939122]
+position = Vector2(0, 0)
+
+[node name="casillero" parent="L_casilleros" index="0" unique_id=1122134136 instance=ExtResource("3_wfpwg")]
+scale = Vector2(2, 2)
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
