@@ -37,6 +37,7 @@ func obtener_markers():
 
 func rotar_loseta():
 	if not esta_activada:
+		print("tenes que activarla putito")
 		return
 	if ControladorAutoload.gastar_movimiento():
 		rotation_degrees += 90 # Replace with function body.

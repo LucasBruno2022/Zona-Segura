@@ -8,7 +8,7 @@
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935 node_paths=PackedStringArray("array_losetas")]
 script = ExtResource("1_qwqio")
-array_losetas = [NodePath("C_losetas/losetas"), null]
+array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2")]
 
 [node name="dado" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
 position = Vector2(1078, 218)
