@@ -3,28 +3,35 @@
 [ext_resource type="PackedScene" uid="uid://cufhkroptgvp4" path="res://escenas/dado/dado.tscn" id="1_do71n"]
 [ext_resource type="Script" uid="uid://df77mt4cx281a" path="res://escenas/main_de_prueba/escena_prueba.gd" id="1_qwqio"]
 [ext_resource type="PackedScene" uid="uid://4ebuoi01gsd8" path="res://escenas/losetas/losetas.tscn" id="2_lyhg5"]
+[ext_resource type="PackedScene" uid="uid://b04dbk4lya5ic" path="res://escenas/losetas/loseta_victoria.tscn" id="4_k52q3"]
 [ext_resource type="PackedScene" uid="uid://dmxmgy6jnijm4" path="res://escenas/jugador/jugador.tscn" id="4_xt27s"]
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935 node_paths=PackedStringArray("array_losetas")]
 script = ExtResource("1_qwqio")
-array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2"), NodePath("C_losetas/losetas3")]
+array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2"), NodePath("C_losetas/losetas3"), NodePath("C_losetas/losetas4"), NodePath("C_losetas/Loseta_victoria")]
 
 [node name="dado" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
-position = Vector2(616, 241)
+position = Vector2(1078, 218)
 
 [node name="C_losetas" type="Node2D" parent="." unique_id=611828411]
 
 [node name="losetas2" parent="C_losetas" unique_id=1138871686 instance=ExtResource("2_lyhg5")]
-position = Vector2(360, 127)
+position = Vector2(266, 484)
 
 [node name="losetas" parent="C_losetas" unique_id=629117344 instance=ExtResource("2_lyhg5")]
 position = Vector2(596, 483)
 
 [node name="losetas3" parent="C_losetas" unique_id=2132812793 instance=ExtResource("2_lyhg5")]
-position = Vector2(935, 114)
+position = Vector2(925, 480)
+
+[node name="losetas4" parent="C_losetas" unique_id=1722437745 instance=ExtResource("2_lyhg5")]
+position = Vector2(596, 164)
+
+[node name="Loseta_victoria" parent="C_losetas" unique_id=26157395 instance=ExtResource("4_k52q3")]
+position = Vector2(907, 156)
 
 [node name="jugador" parent="." unique_id=110248224 instance=ExtResource("4_xt27s")]
-position = Vector2(225, 461)
+position = Vector2(212.00012, 124.00001)
 
 [node name="Control" type="Control" parent="." unique_id=178266556]
 layout_mode = 3
@@ -34,18 +41,18 @@ offset_bottom = 40.0
 
 [node name="rotar_los" type="Button" parent="Control" unique_id=1754653621]
 layout_mode = 0
-offset_left = 885.0
-offset_top = 565.0
-offset_right = 981.0
-offset_bottom = 596.0
+offset_left = 1025.0
+offset_top = 113.0
+offset_right = 1121.0
+offset_bottom = 144.0
 text = "girar loseta"
 
 [node name="activar_los" type="Button" parent="Control" unique_id=980972936]
 layout_mode = 0
-offset_left = 878.0
-offset_top = 476.0
-offset_right = 990.0
-offset_bottom = 507.0
+offset_left = 1018.0
+offset_top = 24.0
+offset_right = 1130.0
+offset_bottom = 55.0
 text = "activar loseta"
 
 [connection signal="resultado_de_dado" from="dado" to="." method="_on_dado_resultado_de_dado"]

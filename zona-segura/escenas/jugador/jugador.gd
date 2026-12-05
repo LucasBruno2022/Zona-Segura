@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 var destino: Marker2D
 var velocidad:= 100
+@export var posicion_inicial: Vector2 
+
 
 func _physics_process(delta):
 	if destino == null:

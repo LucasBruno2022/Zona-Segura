@@ -6,12 +6,18 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	rotar_losetas_azar()
 	dado.resultado_de_dado.connect(_on_dado_resultado_de_dado)
 	#contenedor_losetas.activar_loseta()
 	for los in array_losetas:
 		for cas in los.get_node("L_casilleros").get_children():
 			cas.seleccionado.connect(_on_casillero_seleccionado)
 
+func rotar_losetas_azar():
+	for loseta in array_losetas:
+		var rotacion = randi_range(0, 1)
+		loseta.rotation_degrees = rotacion * 90
+		print(loseta.rotation_degrees)
 
 func _on_casillero_seleccionado(posicion):
 	if ControladorAutoload.gastar_movimiento():

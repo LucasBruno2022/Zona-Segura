@@ -23,6 +23,7 @@ func activar_loseta():
 		frente.visible = true
 		reves.visible = false
 		casilleros.visible = frente.visible
+
 func loseta_seleccionada():
 	ControladorAutoload.seleccionar_loseta(self)
 
