@@ -6,6 +6,8 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	ControladorAutoload.activar_usada = true
+	ControladorAutoload.rotar_usada = true
 	rotar_losetas_azar()
 	dado.resultado_de_dado.connect(_on_dado_resultado_de_dado)
 	#contenedor_losetas.activar_loseta()
@@ -22,6 +24,10 @@ func rotar_losetas_azar():
 func _on_casillero_seleccionado(posicion):
 	if ControladorAutoload.gastar_movimiento():
 		$jugador.Moverme_a(posicion)
+	
+	ControladorAutoload.activar_usada = true
+	ControladorAutoload.rotar_usada = true
+	
 
 func _input(event):
 	if event.is_action_pressed("ui_accept"):

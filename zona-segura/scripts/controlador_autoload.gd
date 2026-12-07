@@ -1,6 +1,8 @@
 class_name Controlador
 extends Node
 
+var activar_usada: bool = true
+var rotar_usada: bool = true
 var movimientos_disponibles := 0
 var loseta_seleccionada: Loseta_Base
 

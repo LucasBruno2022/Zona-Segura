@@ -5,10 +5,11 @@
 [ext_resource type="PackedScene" uid="uid://cl6nycl6i7mo1" path="res://escenas/losetas/loseta_recta.tscn" id="3_xt27s"]
 [ext_resource type="PackedScene" uid="uid://brxsnpu08ga8f" path="res://escenas/losetas/loseta_meta.tscn" id="4_k52q3"]
 [ext_resource type="PackedScene" uid="uid://dmxmgy6jnijm4" path="res://escenas/jugador/jugador.tscn" id="4_xt27s"]
+[ext_resource type="PackedScene" uid="uid://c3eyep0s8ythq" path="res://escenas/losetas/loseta_salida.tscn" id="5_pd4p2"]
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935 node_paths=PackedStringArray("array_losetas")]
 script = ExtResource("1_qwqio")
-array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2")]
+array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2"), NodePath("C_losetas/losetas3")]
 
 [node name="dado" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
 position = Vector2(1078, 218)
@@ -20,6 +21,9 @@ position = Vector2(377, 398)
 
 [node name="losetas2" parent="C_losetas" unique_id=148298531 instance=ExtResource("4_k52q3")]
 position = Vector2(815, 399)
+
+[node name="losetas3" parent="C_losetas" unique_id=1028671719 instance=ExtResource("5_pd4p2")]
+position = Vector2(18, 386)
 
 [node name="jugador" parent="." unique_id=110248224 instance=ExtResource("4_xt27s")]
 position = Vector2(212.00012, 124.00001)
