@@ -16,7 +16,6 @@ func _ready():
 
 func activar_loseta():
 	if esta_activada == true:
-		print("esta activa putito")
 		return
 	if not ControladorAutoload.activar_usada:
 		return
@@ -49,6 +48,6 @@ func _on_area_2d_input_event(viewport, event, shape_idx):
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 			var tween = create_tween()
-			tween.tween_property(self, "scale", Vector2(3,3), 0.2).set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+			tween.tween_property(self, "scale", Vector2(2,2), 0.2).set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
 			tween.tween_property(self, "scale", Vector2.ONE, 0.2)
 			loseta_seleccionada()# Replace with function body.

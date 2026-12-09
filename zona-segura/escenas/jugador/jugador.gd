@@ -19,4 +19,3 @@ func _physics_process(delta):
 
 func Moverme_a(posicion):
 	destino = posicion
-	print("[soy jugador] yendo a casillero, ", posicion)

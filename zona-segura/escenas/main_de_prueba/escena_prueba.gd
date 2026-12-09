@@ -2,9 +2,9 @@ class_name Main
 extends Node2D
 
 @export var array_losetas: Array[Loseta_Base]
-@onready var dado = $dado
+@onready var dado = $CanvasLayer/dado
+const PASO = 100   
 
-# Called when the node enters the scene tree for the first time.
 func _ready():
 	ControladorAutoload.activar_usada = true
 	ControladorAutoload.rotar_usada = true
@@ -22,6 +22,11 @@ func rotar_losetas_azar():
 		print(loseta.rotation_degrees)
 
 func _on_casillero_seleccionado(posicion):
+	var distancia = $jugador.global_position.distance_to(posicion.global_position)
+	print("distancia: ", distancia)
+	if distancia > PASO * 2.0:
+		print("muy lejos ", PASO * 1.8)
+		return
 	if ControladorAutoload.gastar_movimiento():
 		$jugador.Moverme_a(posicion)
 	
