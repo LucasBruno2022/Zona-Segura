@@ -2,44 +2,73 @@
 
 [ext_resource type="PackedScene" uid="uid://cufhkroptgvp4" path="res://escenas/dado/dado.tscn" id="1_do71n"]
 [ext_resource type="Script" uid="uid://df77mt4cx281a" path="res://escenas/main_de_prueba/escena_prueba.gd" id="1_qwqio"]
-[ext_resource type="PackedScene" uid="uid://4ebuoi01gsd8" path="res://escenas/losetas/losetas.tscn" id="2_lyhg5"]
-[ext_resource type="PackedScene" uid="uid://b04dbk4lya5ic" path="res://escenas/losetas/loseta_victoria.tscn" id="4_k52q3"]
+[ext_resource type="PackedScene" uid="uid://cl6nycl6i7mo1" path="res://escenas/losetas/loseta_recta.tscn" id="3_xt27s"]
+[ext_resource type="PackedScene" uid="uid://brxsnpu08ga8f" path="res://escenas/losetas/loseta_meta.tscn" id="4_k52q3"]
 [ext_resource type="PackedScene" uid="uid://dmxmgy6jnijm4" path="res://escenas/jugador/jugador.tscn" id="4_xt27s"]
+[ext_resource type="PackedScene" uid="uid://c3eyep0s8ythq" path="res://escenas/losetas/loseta_salida.tscn" id="5_pd4p2"]
+[ext_resource type="PackedScene" uid="uid://bexnqexn7lwln" path="res://escenas/losetas/loseta_curva.tscn" id="6_0cti3"]
 
 [node name="escena_prueba" type="Node2D" unique_id=366444935 node_paths=PackedStringArray("array_losetas")]
 script = ExtResource("1_qwqio")
-array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2"), NodePath("C_losetas/losetas3"), NodePath("C_losetas/losetas4"), NodePath("C_losetas/Loseta_victoria")]
-
-[node name="dado" parent="." unique_id=1463156652 instance=ExtResource("1_do71n")]
-position = Vector2(1078, 218)
+array_losetas = [NodePath("C_losetas/losetas"), NodePath("C_losetas/losetas2"), NodePath("C_losetas/losetas3"), NodePath("C_losetas/losetas4"), NodePath("C_losetas/losetas5"), NodePath("C_losetas/losetas6"), NodePath("C_losetas/losetas7"), NodePath("C_losetas/losetas8"), NodePath("C_losetas/losetas9"), NodePath("C_losetas/losetas10"), NodePath("C_losetas/losetas11"), NodePath("C_losetas/losetas12"), NodePath("C_losetas/losetas13")]
 
 [node name="C_losetas" type="Node2D" parent="." unique_id=611828411]
 
-[node name="losetas2" parent="C_losetas" unique_id=1138871686 instance=ExtResource("2_lyhg5")]
-position = Vector2(266, 484)
+[node name="losetas" parent="C_losetas" unique_id=629117344 instance=ExtResource("3_xt27s")]
+position = Vector2(500, 398)
 
-[node name="losetas" parent="C_losetas" unique_id=629117344 instance=ExtResource("2_lyhg5")]
-position = Vector2(596, 483)
+[node name="losetas2" parent="C_losetas" unique_id=148298531 instance=ExtResource("4_k52q3")]
+position = Vector2(1454, 86)
 
-[node name="losetas3" parent="C_losetas" unique_id=2132812793 instance=ExtResource("2_lyhg5")]
-position = Vector2(925, 480)
+[node name="losetas3" parent="C_losetas" unique_id=1028671719 instance=ExtResource("5_pd4p2")]
+position = Vector2(183, 398)
 
-[node name="losetas4" parent="C_losetas" unique_id=1722437745 instance=ExtResource("2_lyhg5")]
-position = Vector2(596, 164)
+[node name="losetas4" parent="C_losetas" unique_id=2138204437 instance=ExtResource("6_0cti3")]
+position = Vector2(820, 400)
 
-[node name="Loseta_victoria" parent="C_losetas" unique_id=26157395 instance=ExtResource("4_k52q3")]
-position = Vector2(907, 156)
+[node name="losetas5" parent="C_losetas" unique_id=2097478092 instance=ExtResource("6_0cti3")]
+position = Vector2(500, 83)
+
+[node name="losetas6" parent="C_losetas" unique_id=43059726 instance=ExtResource("3_xt27s")]
+position = Vector2(820, 83)
+
+[node name="losetas7" parent="C_losetas" unique_id=1829387587 instance=ExtResource("6_0cti3")]
+position = Vector2(500, 710)
+
+[node name="losetas8" parent="C_losetas" unique_id=1609450215 instance=ExtResource("3_xt27s")]
+position = Vector2(820, 710)
+
+[node name="losetas9" parent="C_losetas" unique_id=1765240176 instance=ExtResource("6_0cti3")]
+position = Vector2(1138, 87)
+
+[node name="losetas10" parent="C_losetas" unique_id=1437280101 instance=ExtResource("3_xt27s")]
+position = Vector2(1138, 400)
+
+[node name="losetas11" parent="C_losetas" unique_id=1130430248 instance=ExtResource("3_xt27s")]
+position = Vector2(1138, 714)
+
+[node name="losetas12" parent="C_losetas" unique_id=1491650988 instance=ExtResource("3_xt27s")]
+position = Vector2(1454, 400)
+
+[node name="losetas13" parent="C_losetas" unique_id=699970072 instance=ExtResource("6_0cti3")]
+position = Vector2(1453, 713)
 
 [node name="jugador" parent="." unique_id=110248224 instance=ExtResource("4_xt27s")]
-position = Vector2(212.00012, 124.00001)
+position = Vector2(184, 404.99997)
 
-[node name="Control" type="Control" parent="." unique_id=178266556]
+[node name="Camera2D" type="Camera2D" parent="jugador" unique_id=697706207]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1077772920]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=178266556]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 1.5258789e-05
+offset_right = 40.000015
+offset_bottom = 40.000008
 
-[node name="rotar_los" type="Button" parent="Control" unique_id=1754653621]
+[node name="rotar_los" type="Button" parent="CanvasLayer/Control" unique_id=1754653621]
+modulate = Color(1, 0, 0.22352941, 1)
 layout_mode = 0
 offset_left = 1025.0
 offset_top = 113.0
@@ -47,7 +76,8 @@ offset_right = 1121.0
 offset_bottom = 144.0
 text = "girar loseta"
 
-[node name="activar_los" type="Button" parent="Control" unique_id=980972936]
+[node name="activar_los" type="Button" parent="CanvasLayer/Control" unique_id=980972936]
+modulate = Color(1, 0, 0.22352941, 1)
 layout_mode = 0
 offset_left = 1018.0
 offset_top = 24.0
@@ -55,6 +85,9 @@ offset_right = 1130.0
 offset_bottom = 55.0
 text = "activar loseta"
 
-[connection signal="resultado_de_dado" from="dado" to="." method="_on_dado_resultado_de_dado"]
-[connection signal="button_down" from="Control/rotar_los" to="." method="_on_rotar_los_button_down"]
-[connection signal="button_down" from="Control/activar_los" to="." method="_on_activar_los_button_down"]
+[node name="dado" parent="CanvasLayer" unique_id=1463156652 instance=ExtResource("1_do71n")]
+position = Vector2(1078, 218)
+
+[connection signal="button_down" from="CanvasLayer/Control/rotar_los" to="." method="_on_rotar_los_button_down"]
+[connection signal="button_down" from="CanvasLayer/Control/activar_los" to="." method="_on_activar_los_button_down"]
+[connection signal="resultado_de_dado" from="CanvasLayer/dado" to="." method="_on_dado_resultado_de_dado"]

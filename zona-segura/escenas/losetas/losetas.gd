@@ -1,4 +1,4 @@
-class_name Loseta
+class_name Loseta_Base
 extends Node2D
 
 @onready var casilleros = $L_casilleros
@@ -16,7 +16,8 @@ func _ready():
 
 func activar_loseta():
 	if esta_activada == true:
-		print("esta activa putito")
+		return
+	if not ControladorAutoload.activar_usada:
 		return
 	if ControladorAutoload.gastar_movimiento():
 		esta_activada = true
@@ -28,8 +29,6 @@ func loseta_seleccionada():
 	ControladorAutoload.seleccionar_loseta(self)
 
 func obtener_markers():
-	if frente.visible == false:
-		return []
 	var markers = []
 	if not frente.visible:
 		return markers
@@ -38,10 +37,17 @@ func obtener_markers():
 	return markers
 
 func rotar_loseta():
+	if not esta_activada:
+		return
+	if not ControladorAutoload.rotar_usada:
+		return
 	if ControladorAutoload.gastar_movimiento():
 		rotation_degrees += 90 # Replace with function body.
 
 func _on_area_2d_input_event(viewport, event, shape_idx):
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+			var tween = create_tween()
+			tween.tween_property(self, "scale", Vector2(2,2), 0.2).set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+			tween.tween_property(self, "scale", Vector2.ONE, 0.2)
 			loseta_seleccionada()# Replace with function body.
