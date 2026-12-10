@@ -15,8 +15,10 @@ offset_bottom = 406.0
 
 [node name="Label" type="Label" parent="Control" unique_id=244078455]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = -26.0
+offset_top = 2.0
+offset_right = 174.0
+offset_bottom = 47.0
 theme_override_font_sizes/font_size = 32
 text = "salir al menú"
 
@@ -25,4 +27,19 @@ layout_mode = 0
 offset_right = 209.0
 offset_bottom = 48.0
 
+[node name="Label2" type="Label" parent="Control" unique_id=902549057]
+layout_mode = 0
+offset_left = -26.0
+offset_top = -79.0
+offset_right = 174.0
+offset_bottom = -34.0
+theme_override_font_sizes/font_size = 32
+text = "volver a jugar"
+
+[node name="boton2" type="Button" parent="Control/Label2" unique_id=1901195703]
+layout_mode = 0
+offset_right = 209.0
+offset_bottom = 48.0
+
 [connection signal="button_down" from="Control/Label/Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Control/Label2/boton2" to="." method="_on_boton_2_button_down"]
