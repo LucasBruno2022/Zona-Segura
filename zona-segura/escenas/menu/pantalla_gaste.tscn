@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cemifa7qiomd3"]
+
+[ext_resource type="Script" uid="uid://c10n7cw46m811" path="res://escenas/menu/pantalla_gaste.gd" id="1_r81k7"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1481516553]
+script = ExtResource("1_r81k7")
+
+[node name="Control" type="Control" parent="." unique_id=399875146]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 524.0
+offset_top = 366.0
+offset_right = 564.0
+offset_bottom = 406.0
+
+[node name="Label" type="Label" parent="Control" unique_id=244078455]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
+text = "salir al menú"
+
+[node name="Button" type="Button" parent="Control/Label" unique_id=284193639]
+layout_mode = 0
+offset_right = 209.0
+offset_bottom = 48.0
+
+[connection signal="button_down" from="Control/Label/Button" to="." method="_on_button_button_down"]
