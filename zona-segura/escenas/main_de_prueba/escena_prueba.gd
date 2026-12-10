@@ -25,7 +25,7 @@ func _on_casillero_seleccionado(posicion):
 	var distancia = $jugador.global_position.distance_to(posicion.global_position)
 	print("distancia: ", distancia)
 	if distancia > PASO * 2.0:
-		print("muy lejos ", PASO * 1.8)
+		print("muy lejos ", PASO * 1.7)
 		return
 	if ControladorAutoload.gastar_movimiento():
 		$jugador.Moverme_a(posicion)

@@ -54,7 +54,7 @@ position = Vector2(1454, 400)
 position = Vector2(1453, 713)
 
 [node name="jugador" parent="." unique_id=110248224 instance=ExtResource("4_xt27s")]
-position = Vector2(184, 404.99997)
+position = Vector2(83.00001, 497)
 
 [node name="Camera2D" type="Camera2D" parent="jugador" unique_id=697706207]
 
